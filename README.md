@@ -30,3 +30,6 @@ Detected a Hydra SSH brute-force attack from a captured pcap taken during the [R
 
 ## 🧪 Tested Against
 Real pcap captured during live Hydra SSH brute-force attack on Metasploitable2.
+## ⚠️ Known Limitations
+- Brute-force detection currently flags connections to any port — could be refined to prioritize well-known service ports (22, 21, 3306, etc.) to reduce false positives from normal client response traffic.
+- Port scan detection requires SYN-only traffic in the capture; tested successfully against Nmap scans but not present in the SSH brute-force sample.
